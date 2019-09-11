@@ -1,4 +1,4 @@
-Welcome to the 2019.2-Grupo12 wiki!
+Wiki criada para organização e documentação do trabalho de MDS.
 
 ## Equipe
 **Nome** | **Função** | **Email** | **GitHub** 
