@@ -3,9 +3,9 @@ Wiki criada para organização e documentação do trabalho de MDS.
 ## Equipe
 **Nome** | **Função** | **Email** | **GitHub** 
 ---------|------------|-----------|------------
-Damarcones | | damarcones@gmail.com | Damarcones
-Ailamar    | | ailamar.alvesg@gmail.com | ailamaralves
-Matheus    | | mam.macacod@gmail.com | Matheus-AM
-Kalebe     | | calbkalebe@gmail.com | KalebeLopes
-João Victor | | joao15victor08@gmail.com | joao15victor08
-Murilo     | | muriloschiler.ls@gmail.com | muriloschiler
+Damarcones dos Santos | | damarcones@gmail.com | Damarcones
+Ailamar Alves   | | ailamar.alvesg@gmail.com | ailamaralves
+Matheus Amaral    | | mam.macacod@gmail.com | Matheus-AM
+Kalebe Lopes    | | calbkalebe@gmail.com | KalebeLopes
+João Victor de Oliveira| | joao15victor08@gmail.com | joao15victor08
+Murilo Schiler    | | muriloschiler.ls@gmail.com | muriloschiler
