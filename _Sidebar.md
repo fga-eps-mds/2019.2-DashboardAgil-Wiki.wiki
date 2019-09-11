@@ -1,6 +1,6 @@
 **Home**<p>
-**Sprint**<p>
-* [Sprint 0](https://exemplo.com/).
+**Sprints**<p>
+* [Sprint 0](https://github.com/fga-eps-mds/2019.2-Grupo12/wiki/Sprint-0)
 * Sprint 1
 * Sprint 2
 * Sprint 3
