@@ -4,10 +4,20 @@ Realizada em 05/09/2019.
 Nessa primeira sprint, após discutir o que foi proposto como tema, o grupo definiu as ferramentas a serem utilizadas e qual linguagem de acordo com o conhecimento de cada integrante seria mais adequada para o projeto.
 
 ----
+
+### Atualização 
+**Issue** | **Status** | **Pontuação** 
+---------|:------------:|:---------:
+Entender a proposta do projeto |ok | 3
+Definir ferramentas a serem utilizadas  |ok | 3
+Ler documentação das possíveis linguagens  |- | 5
+Definir qual linguagem será mais adequada  |ok| 5
+
+-----
 ### Sprint Review
 
 #### Pontos positivos
-* Escolha da linguagem
+* Escolha da linguagem e ferramentas
 
 #### Pontos negativos
 * Falta de familiaridade com algumas ferramentas 
