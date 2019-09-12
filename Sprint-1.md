@@ -10,7 +10,7 @@ Entender como funcionam os métodos ágeis | | 2
 Aprender método scrum  | | 5
 Ler documentação ZenHub | | 5
 Definir papel de cada integrante  | | 3
-Definir horários dos daylis   | | 1
+Definir horários dos dailys   | | 1
 
 -----
 
