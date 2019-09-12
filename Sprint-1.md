@@ -1,0 +1,17 @@
+Para essa sprint foi decidido que os integrantes do grupo deveriam ler a documentação dos métodos escolhidos para execução do projeto e definir um horário em comum para passar o feedback do que foi feito no dia.
+
+-----
+
+### Atualização 
+**Issue** | **Status** | **Pontuação** 
+---------|------------|:---------:
+Entender como funcionam os métodos ágeis | | 2
+Aprender método scrum  | | 5
+Ler documentação ZenHub | | 5
+Definir horários dos daylis   | | 1
+
+#### Pontos positivos
+* 
+----
+#### Pontos negativos
+* 
