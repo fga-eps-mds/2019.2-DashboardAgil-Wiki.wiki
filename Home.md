@@ -1,6 +1,6 @@
 Wiki criada para organização e documentação do trabalho de MDS.
 
-## Equipe
+## Integrantes MDS
 **Nome** | **Função** | **Email** | **GitHub** 
 ---------|------------|:---------:|:----------:
 Damarcones dos Santos | | damarcones@gmail.com | Damarcones
