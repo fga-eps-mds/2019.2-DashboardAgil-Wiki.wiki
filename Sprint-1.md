@@ -12,6 +12,10 @@ Ler documentação ZenHub | | 5
 Definir papel de cada integrante  | | 3
 Definir horários dos daylis   | | 1
 
+-----
+
+### Sprint Review
+
 #### Pontos positivos
 * 
 ----
