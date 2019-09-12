@@ -18,6 +18,6 @@ Definir horários dos daylis   | | 1
 
 #### Pontos positivos
 * 
-----
+
 #### Pontos negativos
 * 
