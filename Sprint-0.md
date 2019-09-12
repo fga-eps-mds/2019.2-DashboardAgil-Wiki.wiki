@@ -8,10 +8,10 @@ Nessa primeira sprint, após discutir o que foi proposto como tema, o grupo defi
 ### Atualização 
 **Issue** | **Status** | **Pontuação** 
 ---------|:------------:|:---------:
-Entender a proposta do projeto |ok | 3
-Definir ferramentas a serem utilizadas  |ok | 3
-Ler documentação das possíveis linguagens  |- | 5
-Definir qual linguagem será mais adequada  |ok| 5
+Entender a proposta do projeto |ok | 2
+Definir ferramentas a serem utilizadas  |ok | 1
+Ler documentação das possíveis linguagens  |- | 2
+Definir qual linguagem será mais adequada  |ok| 2
 
 -----
 ### Sprint Review
