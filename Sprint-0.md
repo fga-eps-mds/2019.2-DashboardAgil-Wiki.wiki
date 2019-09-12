@@ -1,7 +1,7 @@
 Realizada em 05/09/2019.
 
 ### Proposta
-Nessa primeira sprint, após discutir o que foi proposto como tema, o grupo definiu as ferramentas a serem utilizadas e qual linguagem de acordo com o conhecimento de cada integrante seria mais adequada para o projeto.
+Nessa primeira sprint, após discutir o que foi proposto como tema, o grupo definiu as ferramentas a serem utilizadas e qual linguagem de acordo com a finalidade do projeto e o conhecimento de cada integrante seria mais adequada.
 
 ----
 
