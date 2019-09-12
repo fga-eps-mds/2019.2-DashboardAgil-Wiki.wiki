@@ -6,7 +6,7 @@ Nessa primeira sprint, após discutir o que foi proposto como tema, o grupo defi
 
 #### Pontos positivos
 * Escolha da linguagem
-----
+
 #### Pontos negativos
 * Falta de familiaridade com algumas ferramentas 
 
