@@ -1,3 +1,4 @@
+### Proposta
 Para essa sprint foi decidido que os integrantes do grupo deveriam ler a documentação dos métodos escolhidos para execução do projeto e definir um horário em comum para passar o feedback do que foi feito no dia.
 
 -----
