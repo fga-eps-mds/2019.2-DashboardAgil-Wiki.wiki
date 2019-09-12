@@ -1,5 +1,6 @@
 **Home**<p>
-*[Team](https://github.com/fga-eps-mds/2019.2-Grupo12/wiki)
+* [Team](https://github.com/fga-eps-mds/2019.2-Grupo12/wiki)
+
 **Sprints**<p>
 * [Sprint 0](https://github.com/fga-eps-mds/2019.2-Grupo12/wiki/Sprint-0)
 * [Sprint 1](https://github.com/fga-eps-mds/2019.2-Grupo12/wiki/Sprint-1)
