@@ -1,5 +1,5 @@
 **Home**<p>
-* [Team](https://github.com/fga-eps-mds/2019.2-Grupo12/wiki)
+* [Equipe](https://github.com/fga-eps-mds/2019.2-Grupo12/wiki)
 
 **Sprints**<p>
 * [Sprint 0](https://github.com/fga-eps-mds/2019.2-Grupo12/wiki/Sprint-0)
