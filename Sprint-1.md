@@ -14,6 +14,13 @@ Definir horários dos dailys   | | 1
 
 -----
 
+### Retrospectiva
+As reuniões da sprints serão feitas a cada 7 dias, todas as terças depois da aula e os daily meetings acontecerão às 22 horas. 
+
+
+
+-----
+
 ### Sprint Review
 
 #### Pontos positivos
