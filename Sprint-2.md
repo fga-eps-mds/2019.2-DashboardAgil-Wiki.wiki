@@ -6,7 +6,7 @@ Criada em 17/09/2019.
 -----
 
 ### Atualização 
-**Issue** |**Responsável**| **Status** | **Pontuação** 
+**Issue** |**Responsável**| **Status** | **Valor** 
 ---------|:--------:|:-----------:|:---------:
 Iniciar documento de visão | Ailamar e Matheus | - | 5
 Definir dados a serem filtrados | João Victor, Kalebe e Murilo | - | 3
@@ -18,14 +18,14 @@ Adicionar código de contribuição | Damarcones | - | 1
 Adicionar código de conduta | Damarcones | - | 1
 Nomear o produto | Team | - | 3
 
-**Nome** | **Papel na sprint** 
----------|:-----------:
-Damarcones dos Santos | Scrum Master
-Ailamar Alves  | DevOps
-Matheus Amaral | Product Owner
-Kalebe Lopes  | DevOps
-João Victor de Oliveira | DevOps
-Murilo Schiler  | DevOps
+**Nome** | **Papel na sprint** | **Pontos estimados**
+---------|:-----------:| :-----------:
+Damarcones dos Santos | Scrum Master | 9
+Ailamar Alves  | DevOps | 9
+Matheus Amaral | Product Owner | 11
+Kalebe Lopes  | DevOps | 11
+João Victor de Oliveira | DevOps | 11
+Murilo Schiler  | DevOps | 11
 
 -----
 
@@ -39,4 +39,7 @@ Murilo Schiler  | DevOps
 * 
 
 #### Pontos negativos
+* 
+
+#### A melhorar
 * 
