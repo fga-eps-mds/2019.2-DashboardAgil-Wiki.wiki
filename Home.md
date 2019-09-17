@@ -1,4 +1,4 @@
-Wiki criada para organização e documentação do trabalho de MDS.
+Repositório criado para organização e documentação do trabalho de MDS.
 
 ### Integrantes MDS
 **Nome** | **Email** | **GitHub** 
