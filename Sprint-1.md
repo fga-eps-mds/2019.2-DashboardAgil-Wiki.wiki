@@ -5,7 +5,7 @@ Para essa sprint é esperado que os integrantes do grupo leiam a documentação 
 
 ### Atualização 
 **Issue** | **Status** | **Pontuação** 
----------|------------|:---------:
+---------|:-----------:|:---------:
 Entender como funcionam os métodos ágeis | ok | 2
 Aprender método scrum  | ok | 5
 Ler documentação ZenHub | | 3
