@@ -10,7 +10,7 @@ Criada em 10/09/2019.
 ---------|:-----------:|:---------:
 Entender como funcionam os métodos ágeis | ok | 2
 Aprender método scrum  | ok | 5
-Ler documentação ZenHub | | 3
+Ler documentação ZenHub | ok | 3
 Definir papel de cada integrante  | ok | 3
 Definir horários dos dailys   | ok | 1
 
