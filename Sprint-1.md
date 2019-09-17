@@ -35,9 +35,12 @@ Fechada em 17/09/2019.
 ### Sprint Review
 
 #### Pontos positivos
-* 
+* Entender o método Scrum.
+* Organização do repositório
 
 #### Pontos negativos
-* 
+* Provas durante a sprint.
+
 #### A melhorar
-*
+* Presença de todos os membros nos encontros
+* Tomar decisões mais rápido
