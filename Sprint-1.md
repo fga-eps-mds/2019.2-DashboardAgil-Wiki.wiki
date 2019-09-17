@@ -6,18 +6,17 @@ Para essa sprint foi decidido que os integrantes do grupo deveriam ler a documen
 ### Atualização 
 **Issue** | **Status** | **Pontuação** 
 ---------|------------|:---------:
-Entender como funcionam os métodos ágeis | | 2
-Aprender método scrum  | | 5
-Ler documentação ZenHub | | 5
-Definir papel de cada integrante  | | 3
-Definir horários dos dailys   | | 1
+Entender como funcionam os métodos ágeis | ok | 2
+Aprender método scrum  | ok | 5
+Ler documentação ZenHub | | 3
+Definir papel de cada integrante  | ok | 3
+Definir horários dos dailys   | ok | 1
 
 -----
 
 ### Retrospectiva
-As reuniões da sprints serão feitas a cada 7 dias, todas as terças depois da aula e os daily meetings acontecerão às 22 horas. 
-
-
+As reuniões das sprints serão feitas a cada 7 dias, todas as terças após a aula e os daily meetings acontecerão às 22 horas. Os papeis dos integrantes serão rotacionados inicialmente até que cada encontre sua área preferencial de atuação.
+ 
 
 -----
 
