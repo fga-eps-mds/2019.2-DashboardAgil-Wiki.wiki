@@ -21,3 +21,5 @@ Definir horários dos dailys   | | 1
 
 #### Pontos negativos
 * 
+#### A melhorar
+*
