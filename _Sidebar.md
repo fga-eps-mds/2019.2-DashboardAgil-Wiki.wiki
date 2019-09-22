@@ -1,5 +1,6 @@
 **Home**<p>
 * [Equipe](https://github.com/fga-eps-mds/2019.2-DashboardAgil-Wiki/wiki)
+* [Visão]()
 
 **Sprints**<p>
 * [Sprint 0](https://github.com/fga-eps-mds/2019.2-DashboardAgil-Wiki/wiki/Sprint-0)
