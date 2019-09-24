@@ -27,12 +27,13 @@ Kalebe Lopes  | DevOps | 11
 João Victor de Oliveira | DevOps | 11
 Murilo Schiler  | DevOps | 11
 
+
 -----
 
 ### Retrospectiva
-Ao final da sprint foi foi decidido o nome do produto como DashOwl.
-Foi iniciado o documento de visão mas ainda precisam ser feitas algumas revisões.
+Ao final da sprint concluiu-se que algumas issues ficaram em aberto devido a imprevistos no planejamento. Entretanto decidimos o nome do produto, de acordo com uma votação entre os integrantes o escolhido foi DashOwl. Como esperado, deu-se inicio a escrita do documento de visão mas ainda precisam ser feitas algumas revisões. Outra parte importante concluída foram as requisições na API do GitHub com os dados que serão utilizados no projeto.
 
+Fechada em 24/09/2019.
 
 -----
 
