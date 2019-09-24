@@ -14,12 +14,7 @@ Ler documentação ZenHub | ok | 3
 Definir papel de cada integrante  | ok | 3
 Definir horários dos dailys   | ok | 1
 
------
-
-### Retrospectiva
-Ficou decidido que as reuniões das sprints serão feitas a cada 7 dias, todas as terças após a aula e os daily meetings acontecerão às 22 horas. Os papeis dos integrantes serão rotacionados inicialmente até que cada um encontre sua área de preferência e maior facilidade na construção do projeto. 
-
-**Nome** | **Papel da semana** 
+**Nome** | **Papel da sprint** 
 ---------|:-----------:
 Damarcones dos Santos | Scrum Master
 Ailamar Alves  | DevOps
@@ -27,6 +22,11 @@ Matheus Amaral | Product Owner
 Kalebe Lopes  | DevOps
 João Victor de Oliveira | Developer
 Murilo Schiler  | DevOps
+
+-----
+
+### Retrospectiva
+Ficou decidido que as reuniões das sprints serão feitas a cada 7 dias, todas as terças após a aula e os daily meetings acontecerão às 22 horas. Os papeis dos integrantes serão rotacionados inicialmente até que cada um encontre sua área de preferência e maior facilidade na construção do projeto. 
 
 Fechada em 17/09/2019.
 
