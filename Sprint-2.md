@@ -8,15 +8,15 @@ Criada em 17/09/2019.
 ### Atualização 
 **Issue** |**Responsável**| **Status** | **Valor** 
 ---------|:--------:|:-----------:|:---------:
-Iniciar documento de visão | Ailamar e Matheus | - | 5
+Iniciar documento de visão | Ailamar e Matheus | ok | 5
 Definir dados a serem filtrados | João Victor, Kalebe e Murilo | - | 3
-Fazer requisições na API do GitHub | João Victor, Kalebe e Murilo| - | 5
+Fazer requisições na API do GitHub | João Victor, Kalebe e Murilo| ok | 5
 Definir funcionalidades | Matheus e Damarcones | - | 3
-Criar novos repositórios  | Ailamar | - | 1
-Adicionar pull request templates | Damarcones | Done | 1
-Adicionar código de contribuição | Damarcones | Done | 1
-Adicionar código de conduta | Damarcones | Done | 1
-Nomear o produto | Team | - | 3
+Criar novos repositórios  | Ailamar | ok | 1
+Adicionar pull request templates | Damarcones | ok | 1
+Adicionar código de contribuição | Damarcones | ok | 1
+Adicionar código de conduta | Damarcones | ok | 1
+Nomear o produto | Team | ok | 3
 
 **Nome** | **Papel na sprint** | **Pontos estimados**
 ---------|:-----------:| :-----------:
@@ -30,16 +30,23 @@ Murilo Schiler  | DevOps | 11
 -----
 
 ### Retrospectiva
+Ao final da sprint foi foi decidido o nome do produto como DashOwl.
+Foi iniciado o documento de visão mas ainda precisam ser feitas algumas revisões.
+
 
 -----
 
 ### Sprint Review
 
 #### Pontos positivos
-* 
+* Conseguir API do GitHub
+* Nome do produto
+* Participação de todos integrantes
 
 #### Pontos negativos
-* 
+* Issues incompletas
 
 #### A melhorar
-* 
+* Comunicação
+* Organização do tempo
+* Planejamento das issues
