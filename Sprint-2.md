@@ -13,9 +13,9 @@ Definir dados a serem filtrados | João Victor, Kalebe e Murilo | - | 3
 Fazer requisições na API do GitHub | João Victor, Kalebe e Murilo| - | 5
 Definir funcionalidades | Matheus e Damarcones | - | 3
 Criar novos repositórios  | Ailamar | - | 1
-Adicionar pull request templates | Damarcones | - | 1
-Adicionar código de contribuição | Damarcones | - | 1
-Adicionar código de conduta | Damarcones | - | 1
+Adicionar pull request templates | Damarcones | Done | 1
+Adicionar código de contribuição | Damarcones | Done | 1
+Adicionar código de conduta | Damarcones | Done | 1
 Nomear o produto | Team | - | 3
 
 **Nome** | **Papel na sprint** | **Pontos estimados**
