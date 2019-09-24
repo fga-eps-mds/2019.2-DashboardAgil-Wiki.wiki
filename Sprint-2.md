@@ -18,14 +18,14 @@ Adicionar código de contribuição | Damarcones | ok | 1
 Adicionar código de conduta | Damarcones | ok | 1
 Nomear o produto | Team | ok | 3
 
-**Nome** | **Papel na sprint** | **Pontos estimados**
----------|:-----------:| :-----------:
-Damarcones dos Santos | Scrum Master | 9
-Ailamar Alves  | DevOps | 9
-Matheus Amaral | Product Owner | 11
-Kalebe Lopes  | DevOps | 11
-João Victor de Oliveira | DevOps | 11
-Murilo Schiler  | DevOps | 11
+**Nome** | **Papel na sprint** | **Pontos estimados** | **Pontos alcançados**
+---------|:---------:| :---------: | :---------:
+Damarcones dos Santos | Scrum Master | 9 | 6
+Ailamar Alves  | DevOps | 9 | 9
+Matheus Amaral | Product Owner | 11 | 8
+Kalebe Lopes  | DevOps | 11 | 8
+João Victor de Oliveira | DevOps | 11 | 8
+Murilo Schiler  | DevOps | 11 | 8
 
 
 -----
