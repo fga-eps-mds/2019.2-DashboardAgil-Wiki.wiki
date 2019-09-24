@@ -1,4 +1,7 @@
 ### Proposta
+O foco dessa sprint é revisar e finalizar documentos e arquivos que devem ser apresentados na Release 1.
+
+Criada em 24/09/2019. 
 
 -----
 
@@ -6,7 +9,7 @@
 
 **Issue** |**Responsável**| **Status** | **Valor** 
 ---------|:--------:|:-----------:|:---------:
-Configurar Docker | Team | - | 3
+Configurar Docker | Damarcones | - | 3
 Definir dados a serem filtrados | João Victor, Kalebe e Murilo | - | 3
 Definir funcionalidades | Matheus e Damarcones | - | 3
 Finalizar documento de visão | Team | - | 5
@@ -18,14 +21,18 @@ Criar logo | Damarcones | - | 3
 
 **Nome** | **Papel na sprint** | **Pontos estimados**
 ---------|:-----------:| :-----------:
-Damarcones dos Santos | DevOps | 9
-Ailamar Alves  | DevOps | 9
-Matheus Amaral | Product Owner | 11
-Kalebe Lopes  | DevOps | 11
-João Victor de Oliveira | Scrum Master | 11
-Murilo Schiler  | DevOps | 11
+Damarcones dos Santos | DevOps | 19
+Ailamar Alves  | DevOps | 18
+Matheus Amaral | Product Owner | 19
+Kalebe Lopes  | DevOps | 18
+João Victor de Oliveira | Scrum Master | 18
+Murilo Schiler  | DevOps | 16
 
 -----
+
+### Retrospectiva
+
+----
 
 ### Sprint Review
 
@@ -34,3 +41,6 @@ Murilo Schiler  | DevOps | 11
 
 #### Pontos negativos
 * 
+
+#### A melhorar
+*
