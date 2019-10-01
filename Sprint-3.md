@@ -35,6 +35,7 @@ Murilo Schiler  | DevOps | 16
 Nesssa sprint foi concluido 90% do planejado, ficando alguns debitos apenas no documento de arquitetura.   
 
 Fechada em 01/10/2019.
+
 ----
 
 ### Sprint Review
