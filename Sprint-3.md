@@ -9,18 +9,18 @@ Criada em 24/09/2019.
 
 **Issue** |**Responsável**| **Status** | **Valor** 
 ---------|:--------:|:-----------:|:---------:
-Configurar Docker | Damarcones | - | 3
-Definir dados a serem filtrados | João Victor, Kalebe e Murilo | - | 3
-Definir funcionalidades | Matheus e Damarcones | - | 3
-Finalizar documento de visão | Team | - | 5
+Configurar Docker | Damarcones | ok | 3
+Definir dados a serem filtrados | João Victor, Kalebe e Murilo | ok | 3
+Definir funcionalidades | Matheus e Damarcones | ok | 3
+Finalizar documento de visão | Team | ok | 5
 Criar documento de Arquitetura | Team | - | 8
 Iniciar projeto django | Kalebe | - | 2
-Esboço da interface| Ailamar e Matheus | - | 3
-Criar GitHub pages | João Victor e Ailamar | - | 2 
-Criar logo | Damarcones | - | 3
+Esboço da interface| Ailamar e Matheus | ok | 3
+Criar GitHub pages | João Victor e Ailamar | ok | 2 
+Criar logo | Damarcones | ok | 3
 
 **Nome** | **Papel na sprint** | **Pontos estimados**
----------|:-----------:| :-----------:
+---------|:-------------------:| :-----------:
 Damarcones dos Santos | DevOps | 19
 Ailamar Alves  | DevOps | 18
 Matheus Amaral | Product Owner | 19
@@ -32,15 +32,22 @@ Murilo Schiler  | DevOps | 16
 
 ### Retrospectiva
 
+Nesssa sprint foi concluido 90% do planejado, ficando alguns debitos apenas no documento de arquitetura.   
+
+Fechada em 01/10/2019.
 ----
 
 ### Sprint Review
 
 #### Pontos positivos
-* 
+* Semana universitaria
+* Desempenho
+* Uma visão mais concreta do projeto 
 
 #### Pontos negativos
-* 
+* Muita documentação
+* Falta de um grupo de EPS
 
 #### A melhorar
-*
+* Comunicação
+* Organização diaria para trabalhar no projeto
