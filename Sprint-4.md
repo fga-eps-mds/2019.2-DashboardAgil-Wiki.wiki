@@ -19,8 +19,8 @@ Disponibilizar issues abertas e fechadas por colaborador | Ailamar e Matheus | -
 **Nome** | **Papel na sprint** | **Pontos estimados**
 ---------|:-------------------:| :------------------:
 Damarcones dos Santos | DevOps | 13
-Ailamar Alves  | DevOps | 11
-Matheus Amaral | Product Owner | 11
+Ailamar Alves  | Product Owner | 11
+Matheus Amaral | Scrum Master | 11
 Kalebe Lopes  | DevOps | 11
 João Victor de Oliveira | DevOps | 11
 Murilo Schiler  | DevOps | 13
