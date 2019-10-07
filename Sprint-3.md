@@ -19,14 +19,14 @@ Esboço da interface| Ailamar e Matheus | ok | 3
 Criar GitHub pages | João Victor e Ailamar | ok | 2 
 Criar logo | Damarcones | ok | 3
 
-**Nome** | **Papel na sprint** | **Pontos estimados**
----------|:-------------------:| :-----------:
-Damarcones dos Santos | DevOps | 19
-Ailamar Alves  | DevOps | 18
-Matheus Amaral | Product Owner | 19
-Kalebe Lopes  | DevOps | 18
-João Victor de Oliveira | Scrum Master | 18
-Murilo Schiler  | DevOps | 16
+**Nome** | **Papel na sprint** | **Pontos estimados** | **Pontos alcançados**
+---------|:-------------------:| :------------------: | :-------------------: 
+Damarcones dos Santos | DevOps | 19 | 11
+Ailamar Alves  | DevOps | 18 | 10
+Matheus Amaral | Product Owner | 19 | 11
+Kalebe Lopes  | DevOps | 18 | 8
+João Victor de Oliveira | Scrum Master | 18 | 10
+Murilo Schiler  | DevOps | 16 | 8
 
 -----
 
