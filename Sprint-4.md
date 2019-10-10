@@ -33,11 +33,10 @@ Murilo Schiler  | DevOps | 13
 
 ### Sprint Review
 
-#### Pontos positivos
-* 
-
 #### Pontos negativos
-* 
+* Problemas na instalação do docker
+* Issues incompletas
+* Muitas pendências
 
 #### A melhorar
-*
+* Finalizar todas as issues da sprint
