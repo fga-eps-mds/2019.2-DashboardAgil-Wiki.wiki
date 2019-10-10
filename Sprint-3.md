@@ -14,7 +14,7 @@ Definir dados a serem filtrados | João Victor, Kalebe e Murilo | ok | 3
 Definir funcionalidades | Matheus e Damarcones | ok | 3
 Finalizar documento de visão | Team | ok | 5
 Criar documento de Arquitetura | Team | - | 8
-Iniciar projeto django | Kalebe | - | 2
+Iniciar projeto django | Kalebe | ok | 2
 Esboço da interface| Ailamar e Matheus | ok | 3
 Criar GitHub pages | João Victor e Ailamar | ok | 2 
 Criar logo | Damarcones | ok | 3
@@ -24,7 +24,7 @@ Criar logo | Damarcones | ok | 3
 Damarcones dos Santos | DevOps | 19 | 11
 Ailamar Alves  | DevOps | 18 | 10
 Matheus Amaral | Product Owner | 19 | 11
-Kalebe Lopes  | DevOps | 18 | 8
+Kalebe Lopes  | DevOps | 18 | 10
 João Victor de Oliveira | Scrum Master | 18 | 10
 Murilo Schiler  | DevOps | 16 | 8
 
