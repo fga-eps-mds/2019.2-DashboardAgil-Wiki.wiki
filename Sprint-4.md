@@ -29,7 +29,7 @@ Murilo Schiler  | DevOps | 13 | 8
 
 ### Retrospectiva
 
-Devido a correria na semana dessa 5ª sprint os integrantes se empenharam muito em entregar atividades que deveriam ser apresentadas na Release 1 ficando assim issues incompletas e pendentes para sprint seguinte.
+Devido a correria na semana dessa 5ª sprint os integrantes se empenharam muito em entregar atividades que deveriam ser apresentadas na Release 1 ficando assim issues imcompletas e pendentes para sprint seguinte.
 
 Fechada em 10/10/2019. 
 
