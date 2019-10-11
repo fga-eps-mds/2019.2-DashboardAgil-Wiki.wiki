@@ -1,5 +1,7 @@
 ### Proposta
 
+Nessa sprint
+
 Criada em 10/10/2019. 
 
 -----
@@ -20,10 +22,10 @@ Criar template da homepage | Kalebe Lopes | - | 3
 **Nome** | **Papel na sprint** | **Pontos estimados**
 ---------|:-------------------:| :------------------:
 Damarcones dos Santos | DevOps | 13
-Ailamar Alves  | Product Owner | 11
-Matheus Amaral | Scrum Master | 11
-Kalebe Lopes  | DevOps | 11
-João Victor de Oliveira | DevOps | 11
+Ailamar Alves  | Scrum Master | 11
+Matheus Amaral | DevOps | 11
+Kalebe Lopes  | DevOps | 14
+João Victor de Oliveira | Product Owner | 14
 Murilo Schiler  | DevOps | 13
 
 -----
